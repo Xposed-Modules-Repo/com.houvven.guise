@@ -14,6 +14,8 @@
 
 Guise Reborn 是 Guise 的社区维护续作，是一个面向 **LSPosed / Modern Xposed** 的按应用运行环境伪装模块。它只对用户在 Guise 中明确勾选并同步到 LSPosed 作用域的目标应用生效。
 
+> 机场推荐：[白月光，稳定高速](https://www.sibker.com/register?invite_code=2XQR1UUz)
+
 > 本仓库仅用于 LSPosed 模块发布，不存放源代码。源代码、完整文档与开发历史请访问 [daxiaamu/Guise_Reborn](https://github.com/daxiaamu/Guise_Reborn)。
 
 ## 主要功能
