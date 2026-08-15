@@ -21,6 +21,7 @@ Guise Reborn 是 Guise 的社区维护续作，是一个面向 **LSPosed / Moder
 ## 主要功能
 
 - 设备与系统：品牌、制造商、型号、设备、产品、主板、硬件、Build ID、Fingerprint、Android 版本、SDK 和显示密度。
+- 机型目录：内置 26 个品牌与 8,533 个可选型号，区分界面显示名与实际 Build 品牌/制造商值。
 - 唯一标识：Android ID、IMEI、手机号及应用版本信息。
 - 网络环境：网络类型、Wi-Fi SSID/BSSID/MAC、SIM 运营商、国家代码和多种蜂窝网络字段。
 - 位置相关：经纬度、随机偏移、Wi-Fi 定位信息隐藏、基站定位信息隐藏、LAC/CID。
@@ -53,6 +54,7 @@ Guise Reborn 是 Guise 的社区维护续作，是一个面向 **LSPosed / Moder
 ## 功能边界
 
 - Guise 修改的是目标应用进程中 Android API 的返回结果，不会改变系统全局设置或其他应用的数据。
+- 制造商留空时不 Hook `Build.MANUFACTURER`，目标应用继续读取设备原始值。
 - 坐标修改不覆盖 IP 定位、厂商私有接口、原生私有通道或远程服务推断。
 - Wi-Fi 信息隐藏优先于自定义 SSID/BSSID/MAC；基站信息隐藏优先于 LAC/CID。
 - “允许强制截图”不保证绕过 DRM 或硬件保护内容。
